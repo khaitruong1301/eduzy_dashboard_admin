@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders - Best Store Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+<body style="margin: 0; padding: 0;">
+    <div class="d-flex">
+        <nav class="bg-dark text-light p-3" style="width: 280px; min-height: 100vh; overflow-y: auto;"><div class="mb-4"><h5 class="mb-0"><i class="bi bi-house-fill"></i> Best Store</h5></div><ul class="nav flex-column mb-4"><li class="nav-item mb-2"><a href="index.html" class="nav-link text-light" data-bs-toggle="collapse" data-bs-target="#dashboardMenu"><i class="bi bi-speedometer2"></i> Dashboard<i class="bi bi-chevron-down ms-auto"></i></a><div class="collapse" id="dashboardMenu"><ul class="nav flex-column ms-3 mt-2"><li class="nav-item mb-1"><a href="analytics.html" class="nav-link text-white-50 small">Analytics</a></li><li class="nav-item mb-1"><a href="sales.html" class="nav-link text-white-50 small">Sales</a></li></ul></div></li><li class="nav-item mb-2"><a href="orders.html" class="nav-link text-light bg-secondary rounded" data-bs-toggle="collapse" data-bs-target="#ordersMenu"><i class="bi bi-bag"></i> Orders<i class="bi bi-chevron-down ms-auto"></i></a><div class="collapse show" id="ordersMenu"><ul class="nav flex-column ms-3 mt-2"><li class="nav-item mb-1"><a href="orders.html" class="nav-link text-white-50 small active">All Orders</a></li><li class="nav-item mb-1"><a href="orders-pending.html" class="nav-link text-white-50 small">Pending</a></li><li class="nav-item mb-1"><a href="orders-completed.html" class="nav-link text-white-50 small">Completed</a></li></ul></div></li><li class="nav-item mb-2"><a href="products.html" class="nav-link text-light" data-bs-toggle="collapse" data-bs-target="#productsMenu"><i class="bi bi-box"></i> Products<i class="bi bi-chevron-down ms-auto"></i></a><div class="collapse" id="productsMenu"><ul class="nav flex-column ms-3 mt-2"><li class="nav-item mb-1"><a href="products.html" class="nav-link text-white-50 small">All Products</a></li><li class="nav-item mb-1"><a href="categories.html" class="nav-link text-white-50 small">Categories</a></li><li class="nav-item mb-1"><a href="stock.html" class="nav-link text-white-50 small">Stock</a></li></ul></div></li><li class="nav-item mb-2"><a href="customers.html" class="nav-link text-light" data-bs-toggle="collapse" data-bs-target="#customersMenu"><i class="bi bi-people"></i> Customers<i class="bi bi-chevron-down ms-auto"></i></a><div class="collapse" id="customersMenu"><ul class="nav flex-column ms-3 mt-2"><li class="nav-item mb-1"><a href="customers.html" class="nav-link text-white-50 small">All Customers</a></li><li class="nav-item mb-1"><a href="vip-members.html" class="nav-link text-white-50 small">VIP Members</a></li><li class="nav-item mb-1"><a href="segments.html" class="nav-link text-white-50 small">Segments</a></li></ul></div></li><li class="nav-item mb-2"><a href="messages.html" class="nav-link text-light" data-bs-toggle="collapse" data-bs-target="#messagesMenu"><i class="bi bi-chat-dots"></i> Messages<i class="bi bi-chevron-down ms-auto"></i></a><div class="collapse" id="messagesMenu"><ul class="nav flex-column ms-3 mt-2"><li class="nav-item mb-1"><a href="inbox.html" class="nav-link text-white-50 small">Inbox</a></li><li class="nav-item mb-1"><a href="sent.html" class="nav-link text-white-50 small">Sent</a></li><li class="nav-item mb-1"><a href="archive.html" class="nav-link text-white-50 small">Archive</a></li></ul></div></li></ul></nav>
+        <div class="flex-grow-1 bg-light">
+            <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom"><div class="container-fluid"><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button><span class="navbar-text d-lg-none">Orders</span><div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="#">Contact</a></li></ul><div class="d-flex align-items-center ms-3 gap-3"><button class="btn btn-light"><i class="bi bi-search"></i></button><button class="btn btn-light position-relative"><i class="bi bi-chat-dots"></i><span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">1</span></button><button class="btn btn-light position-relative"><i class="bi bi-bell"></i><span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning">5</span></button><button class="btn btn-light"><i class="bi bi-arrows-fullscreen"></i></button></div></div></div></nav>
+            <div class="p-4">
+                <nav aria-label="breadcrumb" class="mb-4"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Home</a></li><li class="breadcrumb-item active">Orders</li></ol></nav>
+                <div class="d-flex justify-content-between align-items-center mb-4"><h2 class="mb-0">Orders</h2><a href="#" class="btn btn-primary"><i class="bi bi-plus-circle"></i> New Order</a></div>
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <div class="row mb-3 align-items-center">
+                            <div class="col-md-6">
+                                <div class="d-flex align-items-center gap-2">
+                                    <label class="form-label mb-0">Show</label>
+                                    <select class="form-select form-select-sm" style="width: auto;"><option>10</option><option>25</option><option>50</option></select>
+                                    <label class="form-label mb-0">entries</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="text" class="form-control form-control-sm" placeholder="Search orders...">
+                            </div>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-hover">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Order ID</th>
+                                        <th>Customer</th>
+                                        <th>Amount</th>
+                                        <th>Date</th>
+                                        <th>Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>#ORD-001</td>
+                                        <td>John Doe</td>
+                                        <td>$240</td>
+                                        <td>2026/03/20</td>
+                                        <td><span class="badge bg-success">Completed</span></td>
+                                        <td><button class="btn btn-sm btn-outline-primary">View</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#ORD-002</td>
+                                        <td>Jane Smith</td>
+                                        <td>$180</td>
+                                        <td>2026/03/21</td>
+                                        <td><span class="badge bg-warning">Pending</span></td>
+                                        <td><button class="btn btn-sm btn-outline-primary">View</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#ORD-003</td>
+                                        <td>PeterJones</td>
+                                        <td>$320</td>
+                                        <td>2026/03/22</td>
+                                        <td><span class="badge bg-info">Processing</span></td>
+                                        <td><button class="btn btn-sm btn-outline-primary">View</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4 py-3 border-top"><small class="text-muted">© 2026 Best Store. All rights reserved.</small></div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
